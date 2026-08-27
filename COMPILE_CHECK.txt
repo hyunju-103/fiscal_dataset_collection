@@ -1,0 +1,14 @@
+apply_mapping.py: OK
+download_adapter.py: OK
+eclac_main.py: OK
+eurostat_main.py: OK
+adb_main.py: OK
+ciat_main.py: OK
+common.py: OK
+amf_main.py: OK
+oecd_main.py: OK
+idb_main.py: OK
+cemac_main.py: OK
+convert_to_lcu.py: OK
+bceao_main.py: OK
+afdb_aih_main.py: OK
